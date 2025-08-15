@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "titulo": "Aprender Node.js",
+    "completada": false
+  },
+  {
+    "id": 2,
+    "titulo": "Practicar Git y GitHub",
+    "completada": true
+  }
+]
